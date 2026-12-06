@@ -1,0 +1,8 @@
+Package: com.custom.creeperwasdmenu
+Name: CreeperWASDMenu
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Floating Creeper Menu with WASD virtual pad and no-delay A/D spammer
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
